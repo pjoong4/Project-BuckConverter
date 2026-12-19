@@ -1,0 +1,15 @@
+# MATLAB temp files
+*.asv
+*.m~
+*.slxc
+slprj/
+
+# PSIM temp / backup files
+*.autosave
+*.smv
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
